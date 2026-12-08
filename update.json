@@ -6,9 +6,9 @@
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
   "apkUrl": "https://github.com/codecgcg/Ant_Fly_Debuger/releases/download/v1.2.0%283%29/Ant_Fly_Debuger-debug.apk",
-  "sha256": "0b2ba0fafcfc785b84a37777bbc8fcf96eff3ea213ef793c610202a163415824",
-  "fileSize": 98208,
-  "releaseTime": "2026-12-08T08:51:23+08:00",
+  "sha256": "3501639148f15078ea4ff12b55ce7df3afb4bfc201842fada2c315d3cfe4bf8a",
+  "fileSize": 2363388,
+  "releaseTime": "2026-12-08T09:21:25+08:00",
   "releaseNotes": {
     "zh-CN": "新增主页、设置和我的页面；支持10种语言；优化蓝牙连接、权限申请和界面交互。",
     "zh-TW": "新增首頁、設定和我的頁面；支援10種語言；最佳化藍牙連線、權限申請和介面互動。",
