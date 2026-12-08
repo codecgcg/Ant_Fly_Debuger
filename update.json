@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "packageName": "com.kengic.flydebug",
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "minSupportedVersionCode": 1,
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/codecgcg/Ant_Fly_Debuger/releases/download/v1.2.0%283%29/Ant_Fly_Debuger-debug.apk",
+  "sha256": "0b2ba0fafcfc785b84a37777bbc8fcf96eff3ea213ef793c610202a163415824",
+  "fileSize": 98208,
+  "releaseTime": "2026-12-08T08:51:23+08:00",
+  "releaseNotes": {
+    "zh-CN": "新增主页、设置和我的页面；支持10种语言；优化蓝牙连接、权限申请和界面交互。",
+    "zh-TW": "新增首頁、設定和我的頁面；支援10種語言；最佳化藍牙連線、權限申請和介面互動。",
+    "en": "Added Home, Settings and Profile pages, support for 10 languages, and improved BLE connection, permission handling and UI interactions.",
+    "ja": "ホーム、設定、プロフィール画面と10言語対応を追加し、BLE接続、権限処理、画面操作を改善しました。",
+    "ko": "홈, 설정 및 프로필 화면과 10개 언어 지원을 추가하고 BLE 연결, 권한 처리 및 UI 상호작용을 개선했습니다.",
+    "de": "Startseite, Einstellungen und Profil sowie 10 Sprachen hinzugefügt; BLE-Verbindung, Berechtigungen und Bedienung verbessert.",
+    "fr": "Ajout des pages Accueil, Paramètres et Profil, de 10 langues, et amélioration de la connexion BLE, des autorisations et de l’interface.",
+    "es": "Se añadieron las páginas Inicio, Ajustes y Perfil, compatibilidad con 10 idiomas y mejoras en la conexión BLE, los permisos y la interfaz.",
+    "ru": "Добавлены страницы «Главная», «Настройки» и «Профиль», поддержка 10 языков; улучшены BLE-подключение, разрешения и интерфейс.",
+    "pt": "Foram adicionadas as páginas Início, Definições e Perfil, suporte para 10 idiomas e melhorias na ligação BLE, permissões e interface."
+  }
+}
